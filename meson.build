@@ -20,8 +20,9 @@ maus_project = subproject(
 )
 maus_dep = maus_project.get_variable('maus_dep')
 
-if not fs.exists('config.h')
-  configure_file(input: 'config.def.h', output: 'config.h', copy: true,)
+config = meson.current_source_dir() / 'config.h'
+if not fs.exists(config)
+  run_command('cp', meson.current_source_dir() / 'config.def.h', config, check: true)
 endif
 
 inc = include_directories('include')
