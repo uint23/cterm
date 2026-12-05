@@ -1,4 +1,4 @@
 [wrap-git]
 url = https://github.com/uint23/maus.git
-revision = master
+revision = 789cdb4df801baa9cd91442ea06ee48ecae4da29
 depth = 1
